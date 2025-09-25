@@ -1,0 +1,48 @@
+body{font-family:sans-serif;margin:0;padding:0;text-align:center;background:#fafafa}
+header{background:#333;color:#fff;padding:1rem}
+nav a{color:#fff;margin:0 10px;text-decoration:none}
+.hero-img{width:100%;max-height:400px;object-fit:cover}
+.cards{display:flex;justify-content:center;gap:1rem;margin:1rem}
+.card{background:#fff;padding:1rem;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.2)}
+.card img{max-width:200px;display:block;margin:auto}
+form{display:flex;flex-direction:column;max-width:400px;margin:auto;gap:0.5rem}
+footer{background:#222;color:#ccc;padding:1rem;margin-top:1rem}
+
+/* HERO layou5  t (Flexbox) */
+.hero-container{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;direction:ltr}
+.hero-left{flex:0 0 40%;display:flex;flex-direction:column;align-items:center;gap:0.5rem}
+.hero-right{flex:1 1 55%;text-align:right;direction:rtl}
+.hero-img{width:100%;max-width:420px;height:auto;object-fit:cover;border-radius:8px;box-shadow:0 4px 10px rgba(0,0,0,0.15)}
+
+/* Flip image (يتقلب تلقائياً) */
+.flip-img{width:140px;height:auto;transform-style:preserve-3d;backface-visibility:hidden;animation:flipSpin 3s linear infinite;margin-top:8px}
+@keyframes flipSpin{
+  0%{transform:rotateY(0)}
+  50%{transform:rotateY(180deg)}
+  100%{transform:rotateY(360deg)}
+}
+
+/* Cards area - example slider area (Bootstrap carousel will be used) */
+.carousel-item img{max-height:300px;object-fit:cover;width:100%}
+
+/* Responsive adjustments (Media Queries) */
+@media (max-width:768px){
+  .hero-container{flex-direction:column;direction:rtl}
+  .hero-left{flex-basis:100%}
+  .hero-right{flex-basis:100%;text-align:center}
+  .card img{max-width:100%}
+}
+
+/* Form minor styles */
+form label{display:block;text-align:right}
+form input, form textarea{width:100%;padding:0.5rem;border:1px solid #ccc;border-radius:4px}
+/* تصغير وضبط صورة من نحن */
+#about img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 200 auto;       /* لتوسيط الصورة */
+  border-radius: 12px;  /* زوايا دائرية خفيفة (اختياري) */
+  object-fit: cover;    /* يحافظ على الشكل بدون تمدد */
+}
+
